@@ -173,6 +173,7 @@ MindRoom Chat client plugins ship bundled in [MindRoom Chat](https://github.com/
 
 | Plugin | What it adds |
 | --- | --- |
+| [**compaction-export-plugin**](https://github.com/mindroom-ai/compaction-export-plugin) | Exports conversation compaction summaries as YAML snapshots. |
 | [**deep-research-plugin**](https://github.com/mindroom-ai/deep-research-plugin) | Runs bounded, multi-round web research on the agent's configured model and returns cited reports. |
 | [**error-notifier-plugin**](https://github.com/mindroom-ai/error-notifier-plugin) | Posts a short, redacted alert to one Matrix room when MindRoom logs an error, with a suggested fix when it knows one. |
 | [**injection-guard-plugin**](https://github.com/mindroom-ai/injection-guard-plugin) | Checks tool results for prompt injection with a judgment backend before the model reads them, and withholds or marks what it flags. |
@@ -184,6 +185,7 @@ MindRoom Chat client plugins ship bundled in [MindRoom Chat](https://github.com/
 | [**response-audit-plugin**](https://github.com/mindroom-ai/response-audit-plugin) | Audits delivered answers with a judgment backend and asks the agent to verify facts that no lookup supported. |
 | [**restart-resume-plugin**](https://github.com/mindroom-ai/restart-resume-plugin) | Wakes tagged idle threads after MindRoom restarts, then clears their restart tags. |
 | [**shell-guard-plugin**](https://github.com/mindroom-ai/shell-guard-plugin) | Blocks shell commands that would restart, stop, or disable the `mindroom-chat` service the agent runs in. |
+| [**sqlite-memory-plugin**](https://github.com/mindroom-ai/sqlite-memory-plugin) | Stores notes you ask an agent to save in a searchable local SQLite database. |
 | [**thread-goal-plugin**](https://github.com/mindroom-ai/thread-goal-plugin) | Keeps persistent thread goals available across context compaction and restarts. |
 | [**thread-usage-client-plugin**](https://github.com/mindroom-ai/thread-usage-client-plugin) | A MindRoom Chat client plugin: quiet per-thread AI cost, tokens, models, and context window telemetry on Compact cards and thread details. |
 | [**thread-worktree-plugin**](https://github.com/mindroom-ai/thread-worktree-plugin) | Ties a Matrix thread to a git worktree and tells the agent to work there on every turn. |
